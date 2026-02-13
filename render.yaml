@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: project-nathan
+    runtime: php
+    buildCommand: ""  # No build needed for PHP
+    startCommand: bash render-start.sh
+    envVars:
+      - key: PHP_VERSION
+        value: 8.3
+      - key: PORT
+        value: 10000
+    disk:
+      name: data
+      mountPath: /data
+      sizeGB: 1
